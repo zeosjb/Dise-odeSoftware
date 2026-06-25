@@ -9,7 +9,7 @@ export function Welcome() {
           <div className="w-[500px] max-w-[100vw] p-4">
             <img
               src={logoLight}
-              alt="React Router"
+              alt="React Router Algo Algo Algo"
               className="block w-full dark:hidden"
             />
             <img
